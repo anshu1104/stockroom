@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 284" width="1120" height="284" role="img" aria-labelledby="name desc">
+  <title id="name">Stockroom — Order and inventory management</title>
+  <desc id="desc">A draft reserves nothing. Placing two units reduces available stock from ten to eight. Cancellation returns the two units.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="0.4">
+      <stop stop-color="#10182f"/><stop offset="1" stop-color="#202f63"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M0 36V0h36" fill="none" stroke="#b0bdff" stroke-opacity=".11"/>
+    </pattern>
+    <g id="box">
+      <path d="M0-26 34-8 0 10-34-8Z" fill="#95a8ff"/>
+      <path d="M-34-8 0 10V49L-34 31Z" fill="#435fea"/>
+      <path d="M0 10 34-8V31L0 49Z" fill="#6884ff"/>
+      <path d="M-19-16 15 2 15 14 22 10 22-2-12-20Z" fill="#e1e7ff"/>
+      <path d="M-28 15l13 7v6l-13-7Z" fill="#fff" opacity=".85"/>
+    </g>
+  </defs>
+  <rect width="1120" height="284" rx="19" fill="url(#bg)"/>
+  <rect x="510" width="606" height="280" rx="14" fill="url(#grid)"/>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <g transform="translate(69 50) scale(.55)"><use href="#box"/></g>
+    <text x="102" y="64" fill="#b7c5ff" font-size="16" letter-spacing="3" font-weight="700">ORDER &amp; INVENTORY</text>
+    <text x="45" y="152" font-size="76" font-weight="700" letter-spacing="-3.8" fill="#fff">Stockroom</text>
+    <text x="50" y="199" font-size="22" fill="#d8e0ff">Java 21   ·   Spring Boot   ·   PostgreSQL</text>
+    <path d="M52 235h76" stroke="#7691ff" stroke-width="5" stroke-linecap="round"/>
+    <g transform="translate(564 53)">
+      <rect width="509" height="179" rx="18" fill="#101932" stroke="#53649a"/>
+      <path d="M36 58H473" stroke="#2c3960"/>
+      <text x="32" y="37" font-size="14" fill="#bdcbf6" letter-spacing="2" font-weight="600">AVAILABLE STOCK</text>
+      <circle cx="464" cy="31" r="5" fill="#4fe3b8"/>
+      <g fill="#fff" font-size="44" text-anchor="middle" font-weight="700">
+        <text x="88" y="114">10</text><text x="254" y="114">8</text><text x="420" y="114">10</text>
+      </g>
+      <g fill="#bdcbf6" font-size="16" text-anchor="middle">
+        <text x="88" y="147">Draft</text><text x="254" y="147">Placed</text><text x="420" y="147">Cancelled</text>
+      </g>
+      <path d="M145 101h49l-8-8m8 8-8 8M311 101h49l-8-8m8 8-8 8" fill="none" stroke="#7b94ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <g font-size="15" text-anchor="middle" font-weight="600"><text x="169" y="88" fill="#ffbd7a">−2</text><text x="335" y="88" fill="#4fe3b8">+2</text></g>
+    </g>
+  </g>
+</svg>
